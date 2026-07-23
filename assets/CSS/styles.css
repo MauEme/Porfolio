@@ -1,0 +1,26 @@
+* {  
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type: none;
+
+    /* Funte */
+    font-family: "Fraunces", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+
+}
+
+.navbar, ul{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.logo{
+    font-size: 1.5rem;
+}
