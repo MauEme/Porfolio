@@ -14,7 +14,7 @@ diferentes lenguajes empleados.
 - GitHub API (para mostrar proyectos dinámicamente)
 
 ## ✨ Características
-- Diseño responsive
+- Diseño responsive (en desarrollo)
 - Sección de proyectos generada dinámicamente consumiendo la API de GitHub
 - Navegación con scroll suave entre secciones
 
