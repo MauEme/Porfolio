@@ -20,11 +20,30 @@
 :root {
     --color-bg: #0f172a;
     --color-surface: #1e293b;
+    --color-surface-light: #f1f5f9;
     --color-text: #f8fafc;
     --color-text-secondary: #64748b;
     --color-accent: #ff6b35;
     --color-bg-secondary: #dbeafe;
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    padding-top: 6rem;
+}
+
+
+h2{
+    font-size: 2rem;
+    font-weight: 600;
+    padding-bottom: 2rem;
+}
+
+
+
 
 /* CLASE BTN ------------------------------------------------------------ */
 .btn{
@@ -35,18 +54,50 @@
 }
 
 
-/* NAV ------------------------------------------------------------ */
 
+
+/* CLASE TARJETA-TECNOLOGIAS ------------------------------------------------------------*/
+.tarjeta-tecnologias{
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-surface-light);
+    border-radius: 10px;
+    padding: 1rem 3rem;
+    gap: 0.3rem;
+}
+
+.tarjeta-tecnologias h3{
+    color: var(--color-surface);
+    font-size: 1rem;
+    font-weight: 600;
+    
+}
+
+.nombres{
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+}
+
+
+
+
+/* NAV ------------------------------------------------------------ */
 .navbar, .nav-links{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     color: var(--color-text-secondary);
 }
 
 .navbar{
-    padding: 2rem ;
-    
+    padding: 1.8rem ;
+    position: fixed;
+    top: 0;              /* pegado arriba */
+    left: 0;
+    width: 100%;         /* ocupa todo el ancho */
+    z-index: 1000;       /* asegura que quede por encima del contenido */
+    background-color: var(--color-text);
 }
 
 .nav-links{
@@ -64,15 +115,17 @@
 
 
 
-
-
 /* SECCION PRESENTACION ------------------------------------------------------------ */
 .presentacion-seccion{
     display: flex;
-    padding: 5rem;
     background-color: var(--color-bg-secondary);
     text-align: left;
+    justify-content: center;
     align-items: center;
+    max-width: 100%;
+    max-height: 30rem;
+    min-height: 30rem;
+    /* justify-content: center; */
 }
 
 .presentacion-seccion h1{
@@ -92,6 +145,7 @@
     gap: 1rem;
     background-color: var(--color-bg-secondary);
     color: var(--color-text-secondary);
+    
 }
 
 .contenedor-presentacion p span{
@@ -111,10 +165,141 @@
 
 .foto{
     border: solid var(--color-surface) 2px;
+    padding: 2px;
     width: 20rem;
     border-radius: 100%;
     margin-right: 3rem;
+    background-color: var(--color-accent);
 }
 
 
 
+
+/* TECNOLOGIAS ------------------------------------------------------------*/
+.contenedor-tecnologias{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 4rem;
+}
+
+.contenedor-tarjetas-tecnologias{
+    display: flex;
+    justify-content: space-between;
+    gap: 4rem;
+}
+
+.tecnologias-seccion{
+    display: flex;
+    max-width: 100%;
+    max-height: 30rem;
+    min-height: 30rem;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+/* SECCION PROYECTOS ------------------------------------------------------------ */
+.proyectos-seccion{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    max-width: 100%;
+    max-height: 30rem;
+    min-height: 30rem;
+}
+
+.tarjeta-proyectos{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    max-width: 18rem;
+    max-height: 9rem;
+    padding: 1rem;
+    border-radius: 15px;
+    gap: 1rem;
+}
+
+.tarjeta-proyectos p{
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+    overflow: hidden;              /* oculta lo que se desborda */
+    text-overflow: ellipsis;       /* agrega los "..." */
+    display: -webkit-box;          /* activa el modo caja flexible */
+    -webkit-line-clamp: 2;         /* máximo 2 líneas visibles */
+    -webkit-box-orient: vertical;  /* orientación vertical */
+}
+
+.contenedor-proyectos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    
+}
+
+.tarjeta-proyectos .btn{
+    color: var(--color-accent);
+    background-color: var(--color-bg);
+    border: solid 1px var(--color-accent);
+    margin-top: auto; 
+    align-self: flex-start;
+    padding: 0.3rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+
+
+
+
+
+/* FOOTER ------------------------------------------------------------*/
+.footer-contenido{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 20rem;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    /* padding-top: 5rem; */
+    max-width: 100%;
+    max-height: 30rem;
+    min-height: 30rem;
+}
+
+.footer-contenido p{
+    color: var(--color-text-secondary);
+}
+
+.social-links{
+    display: flex;
+    gap: 3rem;
+    margin: 1rem 0 6rem 0;
+}
+
+.contenedor-img-href a{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 0.5rem;
+}
+
+.contenedor-img-href img{
+    width: 3rem;
+    background-color: var(--color-text);
+    padding: 2px;
+    border-radius: 100%;
+    border: solid 1px var(--color-surface-light);
+}

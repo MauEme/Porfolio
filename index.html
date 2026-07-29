@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mauricio Roja</title>
-    <link rel="stylesheet" href="/assets/CSS/styles.css">
+    <link rel="stylesheet" href="./assets/CSS/styles.css">
     <!-- fuentes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,16 +15,16 @@
         <nav class="navbar">
             <a href="" class="logo">Mauricio Roja</a>
             <ul class="nav-links">
-                <li><a href="">Contacto</a></li>
+                <li><a href="#contacto">Contacto</a></li>
                 <li><a href="">Sobre mi</a></li>
-                <li><a href="" class="btn">Proyectos</a></li>
+                <li><a href="#proyectos" class="btn">Proyectos</a></li>
             </ul>
         </nav>
     </header>
     <main>
         <section class="presentacion-seccion">
             <div class="contenedor-foto">
-                <img src="/assets/img/foto-perfil.jpg" class="foto" alt="foto perfil">
+                <img src="./assets/img/foto-perfil.jpg" class="foto" alt="foto perfil">
             </div>
             <div class="contenedor-presentacion">
                 <h1>Hola, soy<span> Mauricio</span></h1>
@@ -36,22 +36,61 @@
                 <a href="" class="btn">Ver proyectos</a>
             </div>
         </section>
-        <section class="proyectos-seccion">
-
+        <section class="tecnologias-seccion">
+            <div class="contenedor-tecnologias">
+                <h2>Tecnologias</h2>
+                <div class="contenedor-tarjetas-tecnologias">
+                    <div class="tarjeta-tecnologias">
+                        <h3>Frontend</h3>
+                        <div class="nombres">
+                            <p>JavaScript • HTML • CSS</p>
+                        </div>
+                    </div>
+                    <div class="tarjeta-tecnologias">
+                        <h3>Backend</h3>
+                        <div class="nombres">
+                            <p>Python • C • NodeJS</p>
+                        </div>
+                    </div>
+                    <div class="tarjeta-tecnologias">
+                        <h3>Bases de datos</h3>
+                        <div class="nombres">
+                            <p>MySQL</p>
+                        </div>
+                    </div>
+                    <div class="tarjeta-tecnologias">
+                        <h3>Herramientas</h3>
+                        <div class="nombres">
+                            <p>Git • GitHub • Linux</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
-        <section class="sobre-mi-seccion">
-
+        <section class="proyectos-seccion" id="proyectos">
+            <h2>Mis proyectos</h2>
+            <div class="contenedor-proyectos">
+                <!-- Contenido generado dinamicamente con JS (archivo main.js) -->
+            </div>
         </section>
     </main>
     <footer>
-        <div class="footer-contenido">
-            <p>© 2026 Mauricio Roja. Todos los derechos reservados.</p>
+        <div class="footer-contenido" id="contacto">
+            <h2>¿Queres trabajar conmigo? Escribime.</h2>
             <div class="social-links">
-                <a href="https://github.com/MauEme" target="_blank">GitHub</a>
-                <a href="https://www.linkedin.com/in/mauricio-roja-935bab277/" target="_blank">Linkedin</a>
-                <a href="mailto:MauricioJroja@gmail.com" target="_blank">MauricioJroja@gmail.com</a>
+                <div class="contenedor-img-href">
+                    <a href="https://github.com/MauEme" target="_blank"><img src="./assets/img/github.png" alt="icono-GitHub">GitHub</a>
+                </div>
+                <div class="contenedor-img-href">
+                    <a href="https://www.linkedin.com/in/mauricio-roja-935bab277/" target="_blank"><img src="./assets/img/linkedin.png" alt="icono-linkedin">Linkedin</a>
+                </div>
+                <div class="contenedor-img-href">
+                    <a href="mailto:MauricioJroja@gmail.com" target="_blank"><img src="./assets/img/gmail.png" alt="icono-email">MauricioJroja@gmail.com</a>  
+                </div>
             </div>
+            <p>© 2026 Mauricio Roja. Todos los derechos reservados.</p>
         </div>
     </footer>
+    <script src="./assets/JS/main.js"></script>
 </body>
 </html>
