@@ -1,9 +1,11 @@
 # Mauricio Roja — Portfolio
 
 Portfolio personal desarrollado para mostrar mis proyectos, tecnologías y experiencia como desarrollador en formación.
+Sitio web tipo Landing-page estatico, donde no use frameworks y el CSS hecho a mano para plasmar mis conocimientos de los
+diferentes lenguajes empleados.
 
 ## 🔗 Demo
-[Ver sitio en vivo](tu-link-de-github-pages-o-hosting)
+[Ver sitio en vivo](https://maueme.github.io/Porfolio/)
 
 ## 🛠️ Tecnologías utilizadas
 - HTML5
@@ -28,7 +30,7 @@ Portfolio personal desarrollado para mostrar mis proyectos, tecnologías y exper
 
 
 ## 🚀 Cómo correrlo localmente
-1. Cloná el repositorio: `git clone https://github.com/MauEme/tu-repo.git`
+1. Cloná el repositorio: `https://github.com/MauEme/Porfolio`
 2. Abrí `index.html` en tu navegador (o usá una extensión tipo Live Server)
 
 ## 📬 Contacto
